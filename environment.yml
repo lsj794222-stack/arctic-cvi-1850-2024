@@ -1,0 +1,22 @@
+name: arctic-cvi
+channels:
+- conda-forge
+dependencies:
+- python=3.11
+- numpy>=1.26
+- pandas>=2.1
+- scipy>=1.11
+- xarray>=2024.1
+- netcdf4>=1.6
+- dask>=2024.1
+- matplotlib>=3.8
+- matplotlib-scalebar>=0.8
+- cartopy>=0.22
+- geopandas>=0.14
+- scikit-learn>=1.4
+- tqdm>=4.66
+- jupyterlab>=4.0
+- pip
+- pip:
+   - pymannkendall>=1.4.3
+   - SALib>=1.5.0

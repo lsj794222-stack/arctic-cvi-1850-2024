@@ -1,0 +1,6 @@
+﻿sea_code,sea_name,erosion_m_yr,erosion_source,settlements_count,settlements_source,PFR_pct,PFR_source,notes
+1,Beaufort Sea,1.4,"Gibbs et al. 2021 (Barter Is.); Jones et al. 2018, 2025 (Drew Pt)",287,Tanguy et al. 2024; Bartsch et al. 2021 (SACHI),92,Obu et al. 2019; ESA Permafrost_cci v4.0,Drew Pt locally 17-22 m/yr; basin mean reported
+2,Chukchi Sea,0.9,Lantuit et al. 2012 (ACD); Bai et al. 2022,412,Tanguy et al. 2024; Ramage et al. 2021,78,Obu et al. 2019; ESA Permafrost_cci v4.0,Discontinuous permafrost along southern coast
+3,East Siberian Sea,2.5,Günther et al. 2013; Nielsen et al. 2020 (Laptev–ESS),318,Tanguy et al. 2024; Bartsch et al. 2021,95,Obu et al. 2019; ESA Permafrost_cci v4.0,Highest basin-mean erosion among core seas
+4,Laptev Sea,1.8,"Günther et al. 2013; Nielsen et al. 2020, 2022",245,Tanguy et al. 2024; Ramage et al. 2021,88,Obu et al. 2019; ESA Permafrost_cci v4.0,Tiksi/Bykovsky local rates up to 6.5 m/yr
+5,Kara Sea,0.7,Novikova et al. 2018 (Baydaratskaya Bay); ACD,523,Tanguy et al. 2024; Forbes et al. 2009 (Yamal-Nenets),45,Obu et al. 2019; ESA Permafrost_cci v4.0,Yamal LNG / Sabetta port drives high settlement count
